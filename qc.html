@@ -543,11 +543,18 @@ html.cl-lcars #classic .cl-vt .ico{left:10px;bottom:4px;width:calc(var(--rh) * .
 /* ---------------- LCARS (interner Schlüssel „lcars2“) – Sternenflotten-Konsole (Farben und Formen nach dem TNG-Original: schwarzer Grund, farbige Segmente mit schmalen Lücken, runde Enden) ----------------
    Eigenständig; „LCARS Lite“ (interner Schlüssel „lcars“) bleibt bis auf die Kachel-Korrektur unverändert. Hinweis: Die Menü-Kacheln brauchten #classic #cl-left, weil die Regel
    „html:not(.cl-gira) #classic .cl-mt“ (Modern-Stil) sonst gewinnt – deshalb blieben sie dunkel und die Schrift wurde schwarz auf dunkel. */
-html.cl-lcars2{--lc2-bg:#000;--lc2-black:#000;--lc2-ink:#FFCC99;--lc2-muted:#CC99CC;--lc2-orange:#FF9900;--lc2-gold:#FFCC66;--lc2-purple:#CC99CC;--lc2-violet:#9999CC;--lc2-blue:#99CCFF;--lc2-peach:#FFCC99;--lc2-red:#CC6666;--lc2-dim:#2a2030;--lc2-line:#3a2a40;--lc2-font:"Antonio","Oswald","Arial Narrow","Roboto Condensed","sans-serif-condensed","Helvetica Neue",Arial,sans-serif}
+/* LCARS-Schrift: Anton (Latin-Auszug, WOFF, eingebettet). Copyright 2020 The Anton Project Authors
+   (https://github.com/googlefonts/AntonFont), SIL Open Font License 1.1 – Lizenztext: licenses/OFL-Anton.txt */
+@font-face{font-family:"QC LCARS";font-style:normal;font-weight:400;font-display:swap;src:url(data:font/woff;base64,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) format("woff")}
+html.cl-lcars2{--lc2-bg:#000;--lc2-black:#000;--lc2-ink:#FFCC99;--lc2-muted:#CC99CC;--lc2-orange:#FF9900;--lc2-gold:#FFCC66;--lc2-purple:#CC99CC;--lc2-violet:#9999CC;--lc2-blue:#99CCFF;--lc2-peach:#FFCC99;--lc2-red:#CC6666;--lc2-dim:#2a2030;--lc2-line:#3a2a40;--lc2-font:"QC LCARS","Antonio","Oswald","Arial Narrow","Roboto Condensed","sans-serif-condensed","Helvetica Neue",Arial,sans-serif}
 html.cl-lcars2 body,html.cl-lcars2 #classic,html.cl-lcars2 #clstage,html.cl-lcars2 #clpop{background:#000;color:var(--lc2-ink);font-family:var(--lc2-font);letter-spacing:.05em;font-variant-numeric:tabular-nums}
 html.cl-lcars2 #classic{--bg:#000;--panel:#0a0710;--ink:#FFCC99;--muted:#CC99CC;--line:#3a2a40;--acc:#FF9900;--acc-soft:#2a1d10;--on:#FFCC66;--ok:#FFCC66;--cool:#99CCFF;--err:#CC6666;color-scheme:dark}
 html.cl-lcars2 #classic :is(.t1,.t2,.cap,.row span,.cl-name,.cl-lrow,.cl-tab,.cl-st,.cl-psel,#cl-nav button,#cl-sys button,#cl-title,.chip){text-transform:uppercase}
 html.cl-lcars2 #classic svg text{text-transform:none}
+html.cl-lcars2{font-synthesis:none}   /* Anton gibt es nur in einem Schnitt: kein künstliches Fett/Kursiv */
+/* Farbige Gira-Symbole in den Zeilen dunkler, damit sie auf den Pastellzellen lesbar bleiben (Schwarz bleibt Schwarz; Hintergrundflächen ausgenommen) */
+html.cl-lcars2 #classic .cl-row svg.qg:not(.qs){filter:brightness(.6) saturate(1.6)}
+html.cl-lcars2 svg.lcg{stroke:none}
 /* Kopfleiste: ein langer Balken aus Segmenten, darunter Titel und Zierleiste */
 html.cl-lcars2 .cl-head{background:#000}
 html.cl-lcars2 .cl-head::before{content:"";position:absolute;left:0;top:8px;width:1366px;height:34px;border-radius:17px;background:linear-gradient(90deg,var(--lc2-violet) 0 252px,#000 252px 258px,var(--lc2-peach) 258px 398px,#000 398px 404px,var(--lc2-orange) 404px 1112px,#000 1112px 1118px,var(--lc2-purple) 1118px 100%)}
@@ -556,6 +563,20 @@ html.cl-lcars2 .cl-head>span,html.cl-lcars2 #cl-title{z-index:1}
 html.cl-lcars2 #cl-date,html.cl-lcars2 #cl-time,html.cl-lcars2 #cl-tout,html.cl-lcars2 #cl-tin{color:#000;font-weight:700;font-size:17px;top:15px}
 html.cl-lcars2 #cl-date{left:20px}html.cl-lcars2 #cl-time{left:258px;width:140px}html.cl-lcars2 #cl-tout{left:1134px}html.cl-lcars2 #cl-tin{left:1256px}
 html.cl-lcars2 #cl-title{left:18px;top:47px;color:var(--lc2-orange);font-size:30px;font-weight:700;letter-spacing:.14em}
+/* Statuszeile im Kopf (nur LCARS): Ticker in der orangen Zelle, darunter drei Statuslichter (Verbindung · Gefahr · Achtung) */
+#cl-tick,#cl-lb,#cl-lr,#cl-lg{display:none}
+html.cl-lcars2 .cl-head::after{display:none}
+html.cl-lcars2 #cl-tick{display:block;position:absolute;left:414px;top:15px;width:692px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:#000;font-weight:700;font-size:17px;text-transform:uppercase;z-index:1}
+html.cl-lcars2 :is(#cl-lb,#cl-lr,#cl-lg){display:block;position:absolute;top:54px;height:18px;line-height:18px;box-sizing:border-box;padding:0 12px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;background:var(--c);color:#000;z-index:1}
+html.cl-lcars2 #cl-lb{--c:var(--lc2-blue);left:520px;width:160px;border-radius:9px 0 0 9px}
+html.cl-lcars2 #cl-lr{--c:var(--lc2-bad);left:686px;width:164px}
+html.cl-lcars2 #cl-lg{--c:var(--lc2-warn);left:856px;right:0}
+html.cl-lcars2 :is(#cl-lb,#cl-lr,#cl-lg).lt-off{background:var(--lc2-dim);color:var(--c)}
+html.cl-lcars2 #classic.cl-phone :is(#cl-tick,#cl-lb,#cl-lr,#cl-lg){display:none}
+/* 4:3: Kopf ist 1024 breit – Temperaturzelle rechts anlegen (vorher abgeschnitten) */
+html.cl-lcars2 #classic.cl-43 .cl-head::before{width:1024px;background:linear-gradient(90deg,var(--lc2-violet) 0 252px,#000 252px 258px,var(--lc2-peach) 258px 398px,#000 398px 404px,var(--lc2-orange) 404px 770px,#000 770px 776px,var(--lc2-purple) 776px 100%)}
+html.cl-lcars2 #classic.cl-43 #cl-tout{left:792px}html.cl-lcars2 #classic.cl-43 #cl-tin{left:914px}
+html.cl-lcars2 #classic.cl-43 #cl-tick{width:350px}
 html.cl-lcars2 #clstage::before{content:"";position:absolute;left:680px;top:86px;width:6px;height:640px;background:linear-gradient(#FF9900 0 318px,#000 318px 322px,#9999CC 322px)}
 /* Hauptmenü / Listen links */
 html.cl-lcars2 #classic #cl-left{background:#000;border:0;border-radius:0}
@@ -607,6 +628,8 @@ html.cl-lcars2 #classic .cl-vt{background:#0a0710;border:0;border-radius:24px 0 
 html.cl-lcars2 #classic .cl-vt:nth-child(4n+1){--tc:#FF9900}html.cl-lcars2 #classic .cl-vt:nth-child(4n+2){--tc:#CC99CC}html.cl-lcars2 #classic .cl-vt:nth-child(4n+3){--tc:#99CCFF}html.cl-lcars2 #classic .cl-vt:nth-child(4n){--tc:#9999CC}
 html.cl-lcars2 #classic .cl-vt .cap{left:30px;color:var(--tc,#FF9900);font-weight:700;letter-spacing:.12em}
 html.cl-lcars2 #classic .cl-vt .ico{left:26px;bottom:3px;width:calc(var(--rh) * .88);height:calc(var(--rh) * .6);color:var(--lc2-peach)}
+/* Leuchten in der Kachelfarbe hinter dem Symbol */
+html.cl-lcars2 #classic .cl-vt .ico svg{filter:drop-shadow(0 0 5px color-mix(in srgb,var(--glow,var(--tc,#FF9900)) 55%,transparent))}
 html.cl-lcars2 #classic .cl-vt .list{left:42%;right:12px;top:calc(var(--rh) * .09 + var(--fc) * 1.3);bottom:4px}
 html.cl-lcars2 #classic .cl-vt .row{font-size:min(12px,calc(var(--rh) * .165));line-height:1.1;padding:0;border-bottom:1px solid var(--lc2-line)}
 html.cl-lcars2 #classic .cl-vt .row span{color:var(--lc2-purple)}html.cl-lcars2 #classic .cl-vt .row b{color:var(--lc2-peach);font-weight:700}html.cl-lcars2 #classic .cl-vt .row u{color:var(--lc2-purple)}
@@ -614,6 +637,15 @@ html.cl-lcars2 #classic .cl-vt .big{color:var(--lc2-peach);font-weight:400}html.
 html.cl-lcars2 #classic .cl-vt .gauge .gv{fill:var(--lc2-peach)}html.cl-lcars2 #classic .cl-vt .gauge .gu,html.cl-lcars2 #classic .cl-vt .gauge .gm{fill:var(--lc2-purple)}
 html.cl-lcars2 #classic .cl-vt .chip{background:var(--lc2-violet);color:#000;border:0}
 html.cl-lcars2 #classic .chip{background:var(--lc2-violet);color:#000;border:0;border-radius:16px;font-weight:700}
+/* Meldungen: Info grün, Achtung gelb, Gefahr rot (die Farben stehen hier und lassen sich einfach ändern) */
+html.cl-lcars2{--lc2-info:#99CC99;--lc2-warn:#FFCC33;--lc2-bad:#DD5555}
+html.cl-lcars2 #classic .chip.lv-info{background:var(--lc2-info)}
+html.cl-lcars2 #classic .chip.lv-warn{background:var(--lc2-warn)}
+html.cl-lcars2 #classic .chip.lv-bad{background:var(--lc2-bad)}
+html.cl-lcars2 #classic .chip.act{outline:2px solid var(--lc2-peach);outline-offset:2px}
+html.cl-lcars2 #classic .mlist.lv-info .mrow{border-left:5px solid var(--lc2-info)}
+html.cl-lcars2 #classic .mlist.lv-warn .mrow{border-left:5px solid var(--lc2-warn)}
+html.cl-lcars2 #classic .mlist.lv-bad .mrow{border-left:5px solid var(--lc2-bad)}
 html.cl-lcars2 #classic .cl-pgb{background:#000;border:0;gap:3px}
 html.cl-lcars2 #classic .cl-pgb button{background:var(--lc2-violet);color:#000!important;border:0!important;border-radius:0}
 html.cl-lcars2 #classic .cl-pgb button:hover{background:var(--lc2-orange)}
@@ -696,7 +728,7 @@ html.cl-lcars2 #app input,html.cl-lcars2 #app select,html.cl-lcars2 #app textare
 </section>
 
 <section id="classic" class="hidden"><div id="clstage">
-  <div class="cl-head"><span id="cl-date"></span><span id="cl-time"></span><span id="cl-tout"></span><span id="cl-tin"></span><div id="cl-title"></div></div>
+  <div class="cl-head"><span id="cl-date"></span><span id="cl-time"></span><span id="cl-tout"></span><span id="cl-tin"></span><div id="cl-title"></div><span id="cl-tick"></span><span id="cl-lb"></span><span id="cl-lr"></span><span id="cl-lg"></span></div>
   <div id="cl-left"></div>
   <div class="cl-quad" style="top:87px"><div id="cl-q1c"></div><div id="cl-q1b" class="cl-qb"></div></div>
   <div class="cl-quad" style="top:408px"><div id="cl-q2c"></div><div id="cl-q2b" class="cl-qb"></div></div>
@@ -761,7 +793,7 @@ if (location.protocol === "http:" && location.hostname && !/^(localhost|127\.)/.
      C→S 80||  → S→C 81|zeit|        Keepalive
    Dateien: https://<HS>/quad/client/client_project.xml?<sid>
    ============================================================ */
-const VERSION = "0.9.64-lcars43";
+const VERSION = "0.9.64-lcars43e";
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const store = {
@@ -810,7 +842,31 @@ const P = {
   umb:'<path d="M3 12a9 9 0 0 1 18 0zM12 12v7a2 2 0 0 1-4 0M12 3v0"/>',
   up:'<path d="M6 15l6-6 6 6"/>', down:'<path d="M6 9l6 6 6-6"/>', stop:'<rect x="7" y="7" width="10" height="10" rx="1.5"/>'
 };
-const svg = (k, fill) => `<svg viewBox="0 0 24 24" fill="${fill ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${P[k] || P.info}</svg>`;
+/* LCARS-Ersatzsymbole (eigene Zeichnungen, gefüllte Blöcke mit runden Enden); nur im Stil „LCARS“, sonst die Linien-Symbole oben */
+const PL = {
+  bulb:'<circle cx="12" cy="9.5" r="6.5"/><rect x="8.5" y="17" width="7" height="2.4" rx="1.2"/><rect x="9.5" y="20.2" width="5" height="2" rx="1"/>',
+  dim:'<rect x="3" y="15" width="3.2" height="6" rx="1.4"/><rect x="8.4" y="11" width="3.2" height="10" rx="1.4"/><rect x="13.8" y="7" width="3.2" height="14" rx="1.4"/><rect x="19.2" y="3" width="2.4" height="18" rx="1.2"/>',
+  blind:'<rect x="4" y="3" width="16" height="3" rx="1.5"/><rect x="4" y="8" width="16" height="3" rx="1.5"/><rect x="4" y="13" width="16" height="3" rx="1.5"/><rect x="9" y="18" width="6" height="3" rx="1.5"/>',
+  temp:'<rect x="9.8" y="2.5" width="4.4" height="12.5" rx="2.2"/><circle cx="12" cy="17.8" r="4.2"/>',
+  scene:'<rect x="3" y="3" width="8" height="8" rx="4"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="4"/>',
+  color:'<circle cx="12" cy="12" r="9" opacity=".45"/><path d="M12 3a9 9 0 0 1 7.8 13.5L12 12z"/>',
+  gauge:'<path d="M2.6 17.5a9.4 9.4 0 1 1 18.8 0h-3.6a5.8 5.8 0 1 0-11.6 0z"/><rect x="11" y="9" width="2.4" height="9" rx="1.2" transform="rotate(40 12.2 17.5)"/>',
+  info:'<path fill-rule="evenodd" d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19zm-1.3 8h2.6v7h-2.6zm0-3.8h2.6v2.4h-2.6z"/>',
+  text:'<rect x="3" y="4" width="18" height="3.4" rx="1.7"/><rect x="3" y="10.3" width="18" height="3.4" rx="1.7"/><rect x="3" y="16.6" width="11" height="3.4" rx="1.7"/>',
+  push:'<circle cx="12" cy="12" r="9.5" opacity=".4"/><circle cx="12" cy="12" r="5.5"/>',
+  lock:'<rect x="4.5" y="10.5" width="15" height="11" rx="2.5"/><path d="M7.8 10.5V8a4.2 4.2 0 0 1 8.4 0v2.5h-2.6V8a1.6 1.6 0 0 0-3.2 0v2.5z"/>',
+  battery:'<rect x="2.5" y="7" width="17" height="10" rx="2.5" opacity=".4"/><rect x="4.5" y="9" width="9" height="6" rx="1.2"/><rect x="20.5" y="10" width="2" height="4" rx="1"/>',
+  bin:'<rect x="4" y="5" width="16" height="3" rx="1.5"/><rect x="9" y="2.5" width="6" height="2.5" rx="1"/><path d="M5.5 9.5h13l-1 10.5a2 2 0 0 1-2 1.8H8.5a2 2 0 0 1-2-1.8z"/>',
+  link:'<rect x="2.5" y="8.5" width="11" height="7" rx="3.5" opacity=".5"/><rect x="10.5" y="8.5" width="11" height="7" rx="3.5"/>',
+  plug:'<path fill-rule="evenodd" d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm1.6 5.5h1.8V12H9.6zm4.2 0h1.8V12h-1.8zm-2.6 6.5h1.6v2.2h-1.6z"/>',
+  window:'<path fill-rule="evenodd" d="M5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-13A2.5 2.5 0 0 1 5.5 3zm-.2 2.3h5.8v5.8H5.3zm7.6 0h5.8v5.8h-5.8zm-7.6 7.6h5.8v5.8H5.3zm7.6 0h5.8v5.8h-5.8z"/>',
+  door:'<path fill-rule="evenodd" d="M6 2.5h12A1.5 1.5 0 0 1 19.5 4v17.5h-15V4A1.5 1.5 0 0 1 6 2.5zm8.5 10.5a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0z"/>',
+  fan:'<circle cx="12" cy="12" r="2.4"/><path d="M12 9.4V3.5a3.3 3.3 0 0 1 6.2 1.6c0 2.4-2.4 4.3-6.2 4.3z"/><path d="M12 9.4V3.5a3.3 3.3 0 0 1 6.2 1.6c0 2.4-2.4 4.3-6.2 4.3z" transform="rotate(90 12 12)"/><path d="M12 9.4V3.5a3.3 3.3 0 0 1 6.2 1.6c0 2.4-2.4 4.3-6.2 4.3z" transform="rotate(180 12 12)"/><path d="M12 9.4V3.5a3.3 3.3 0 0 1 6.2 1.6c0 2.4-2.4 4.3-6.2 4.3z" transform="rotate(270 12 12)"/>',
+  home:'<path d="M12 2.5l9.5 8.2h-2.6V21H14v-6h-4v6H5.1V10.7H2.5z"/>'
+};
+const svg = (k, fill) => PL[k] && document.documentElement.classList.contains("cl-lcars2")
+  ? `<svg viewBox="0 0 24 24" fill="currentColor" stroke="none" class="lcg" aria-hidden="true">${PL[k]}</svg>`
+  : `<svg viewBox="0 0 24 24" fill="${fill ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${P[k] || P.info}</svg>`;
 
 /* ---------------- Vorlagen → Elementart ---------------- */
 const KIND = {"1-101":"switch","1-106":"switch_pin","1-114":"switch_value","1-118":"button","1-102":"dimmer","32-300":"dimmer",
@@ -826,7 +882,7 @@ const icoKey = n => (n || "").toLowerCase().replace(/\.xaml$/, "").replace(/^w\.
 function qi(name, fallback, fill) { const k = icoKey(name), v = k && QCI.get(k); return v ? `<svg viewBox="${v.v}" class="qci" aria-hidden="true">${v.b}</svg>` : svg(fallback, fill); }
 /* Originalraster (Klassisch): ganzes XAML-Canvas, auf die Zelle gestreckt wie im QuadClient */
 function qf(name, stretch) { const k = icoKey(name), v = k && QCI.get(k); if (!v) return "";
-  return `<svg viewBox="0 0 ${v.w} ${v.h}" preserveAspectRatio="${stretch ? "none" : "xMidYMid meet"}" width="100%" height="100%" aria-hidden="true">${v.b}</svg>`; }
+  return `<svg viewBox="0 0 ${v.w} ${v.h}" preserveAspectRatio="${stretch ? "none" : "xMidYMid meet"}" width="100%" height="100%" class="qg${stretch ? " qs" : ""}" aria-hidden="true">${v.b}</svg>`; }
 /* Symbol auf seine sichtbare Grafik zuschneiden: viele Gira-Symbole (z. B. Ressourcen) sitzen klein in einer großen, leeren Fläche – im Raster wirkten sie dadurch winzig */
 const QTIGHT = new Map();
 function qfTight(name) { const k = icoKey(name), v = k && QCI.get(k); if (!v) return "";
@@ -843,7 +899,29 @@ function qfTight(name) { const k = icoKey(name), v = k && QCI.get(k); if (!v) re
         vb = `${((x1 - r0.left) * sx - pad).toFixed(2)} ${((y1 - r0.top) * sy - pad).toFixed(2)} ${(w + 2 * pad).toFixed(2)} ${(h + 2 * pad).toFixed(2)}`; }
     } catch (e) { /* Messung nicht möglich -> ganzes Symbol */ }
     QTIGHT.set(k, vb); }
-  return `<svg viewBox="${vb}" preserveAspectRatio="xMidYMid meet" width="100%" height="100%" aria-hidden="true">${v.b}</svg>`; }
+  const g = lcGrad(vb, v.b, k);
+  return `<svg viewBox="${vb}" preserveAspectRatio="xMidYMid meet" width="100%" height="100%" class="qg"${g.glow} aria-hidden="true">${g.d}${g.b}</svg>`; }
+/* LCARS: einfarbige (helle) Symbolteile bekommen einen Farbverlauf statt einer Flächenfarbe.
+   Palette je Symbol (LCG, Schlüssel = Symbolname ohne „w.“/„.xaml“): [oben, unten]; ohne Eintrag: Kachelfarbe (--tc) → Pfirsich.
+   Überschreiben per CSS: --ig1 / --ig2. Farbige Gira-Teile (Rot, Blau …) bleiben unverändert. */
+const LCG = {
+  "1-2_flamme":     ["#FF5A36", "#FFCC66"],   // Pelletofen: Flammenspitze rot → Glut gelb
+  "1-2_waerme":     ["#FFCC66", "#FF6A4D"],   // Heizung: Wärme gelb → rot
+  "1-2_gluehbirne": ["#FFF0A8", "#FFB000"],   // Licht: hell → warmes Gelb
+  "1-2_strom":      ["#FFE066", "#FF9900"],   // Geräte: Strom gelb → orange
+  "1-2_fenster":    ["#E6F6FF", "#7DB8F0"],   // Fenster: Glas hellblau
+  "1-2_alarm":      ["#FFB347", "#E05A5A"],   // Störung: orange → rot
+  "1-2_temp":       ["#99CCFF", "#FF8A5C"]    // Temperatur: kalt blau → warm orange
+};
+let QGID = 0;
+function lcGrad(vb, body, key) {
+  if (!document.documentElement.classList.contains("cl-lcars2") || body.indexOf("currentColor") < 0) return { d: "", b: body, glow: "" };
+  const id = "qgg" + (++QGID), [x, y, w, h] = vb.split(" ").map(Number), pal = LCG[key];
+  const c1 = pal ? `var(--ig1,${pal[0]})` : "var(--ig1,var(--tc,#FF9900))", c2 = pal ? `var(--ig2,${pal[1]})` : "var(--ig2,#FFCC99)";
+  const d = `<defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${x}" y1="${y}" x2="${(x + w * 0.4).toFixed(2)}" y2="${(y + h).toFixed(2)}">`
+    + `<stop offset="0" style="stop-color:${c1}"/><stop offset="1" style="stop-color:${c2}"/></linearGradient></defs>`;
+  return { d, b: body.replace(/currentColor/g, `url(#${id})`), glow: pal ? ` style="--glow:${pal[0]}"` : "" };
+}
 const qfT = n => document.documentElement.classList.contains("cl-lcars2") ? qfTight(n) : qf(n);   // Zuschnitt nur in LCARS (lcars2)
 async function unzipPick(buf, want) {                    // nur die gewünschten Einträge (Name klein, ohne Pfad) entpacken
   const dv = new DataView(buf), u8 = new Uint8Array(buf), out = new Map(), td = new TextDecoder("utf-8");
@@ -3086,6 +3164,8 @@ document.addEventListener("load", e => {                        // Endpunkt-Kame
 
 /* 0-4 Meldungsarchiv. Abruf wie das Original (CMsgArchiv.checkReload / CDownloadMsgArchiv):
    /quad/msg/<archid>/1000?<sid> -> <msgarch><msg date="yyyyMMddHHmmss" text="…"/>…   Projekt: <archive reload="s"><msgarchiv title archid/> */
+/* Stufe eines Meldungsarchivs aus seinem Namen: Gefahr = rot, Achtung = gelb, Info = grün (derzeit im Stil LCARS sichtbar) */
+const msgLv = t => { const s = String(t || ""); return /gefahr|alarm|st[oö]r|fehler|kritisch|brand|feuer|danger|alert/i.test(s) ? " lv-bad" : /achtung|warn|hinweis|caution/i.test(s) ? " lv-warn" : /info/i.test(s) ? " lv-info" : ""; };
 PLUGIN_TYPES["0-4"] = {
   name: "Meldungsarchiv",
   read: x => { const a = x.querySelector("archive"), rl = parseInt(a && a.getAttribute("reload"), 10);
@@ -3108,7 +3188,7 @@ PLUGIN_TYPES["0-4"] = {
   },
   html: d => {
     const tabs = d.arcs.length > 1 ? `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">${d.arcs.map((k, i) =>
-      `<button class="chip${i === d.cur ? " act" : ""}" data-pa="arc" data-i="${i}">${esc(k.title)}</button>`).join("")}</div>` : "";
+      `<button class="chip${i === d.cur ? " act" : ""}${msgLv(k.title)}" data-pa="arc" data-i="${i}">${esc(k.title)}</button>`).join("")}</div>` : "";
     if (!d.arcs.length) return '<p class="note">Kein Archiv eingerichtet.</p>';
     if (!d.msgs) return tabs + '<p class="note">Lade Meldungen …</p>';
     const q = d.q.trim().toLowerCase(), list = q ? d.msgs.filter(m => m.text.toLowerCase().includes(q)) : d.msgs;
@@ -3116,7 +3196,7 @@ PLUGIN_TYPES["0-4"] = {
         <input data-pa="q" type="search" placeholder="Suchen …" value="${esc(d.q)}" style="flex:1;min-width:0;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:9px;padding:8px 10px;font:inherit">
         <button class="chip" data-pa="reload" title="Neu laden">${svg("repeat")}</button></div>
       ${d.err ? `<p class="note">Meldungen konnten nicht geladen werden: ${esc(d.err)}</p>` : ""}
-      ${list.length ? `<div class="mlist">${list.slice(0, 300).map(m => `<div class="mrow"><time>${esc(camTxt(m.date))}</time><span>${esc(m.text)}</span></div>`).join("")}</div>`
+      ${list.length ? `<div class="mlist${msgLv(d.arcs[d.cur] && d.arcs[d.cur].title)}">${list.slice(0, 300).map(m => `<div class="mrow"><time>${esc(camTxt(m.date))}</time><span>${esc(m.text)}</span></div>`).join("")}</div>`
         : `<p class="note">${q ? "Keine Treffer." : "Keine Meldungen."}</p>`}
       <p class="note" style="margin:8px 0 0">${list.length}${q ? " von " + d.msgs.length : ""} Meldungen${list.length > 300 ? " (300 angezeigt)" : ""}${d.at ? " · Stand " + d.at.toLocaleTimeString("de-DE") : ""}${d.reload ? " · aktualisiert alle " + d.reload + " s" : ""}</p>`;
   },
@@ -3727,6 +3807,53 @@ function clPhoneOpen() {
   if (!PLUGIN_TYPES[p.cls]) { clHostClose(H); H.body.innerHTML = `<div class="cl-qmsg"><b>${esc(p.title)}</b><span>Dieses Plugin kann der Client noch nicht.</span></div>`; return; }
   openPlugin(p.title, p.id, H);
 }
+/* Statuszeile im LCARS-Kopf: letzte Meldung (Ticker) und Zähler Gefahr/Achtung der letzten 24 h aus den Meldungsarchiven.
+   Die Archive stammen aus den Meldungsarchiv-Plugins des Projekts; Stufe aus dem Archivnamen (msgLv). Abfrage höchstens einmal pro Minute. */
+const CLHM = { arcs: null, last: "", n: { bad: null, warn: null }, at: 0, busy: false, err: false };
+async function clHeadPoll() {
+  if (CLHM.busy || Date.now() - CLHM.at < 55000) return;
+  CLHM.busy = true;
+  try {
+    if (!CLHM.arcs) {
+      const m = new Map();
+      for (const pi of Object.values(PLUGS || {})) if (pi.cls === "0-4") {
+        const x = new DOMParser().parseFromString(await hsGet("/quad/plugins/project/" + pi.project), "text/xml");
+        x.querySelectorAll("msgarchiv").forEach(a => { const id = a.getAttribute("archid"); if (id && !m.has(id)) m.set(id, a.getAttribute("title") || ""); });
+      }
+      CLHM.arcs = [...m].map(([id, title]) => ({ id, lv: msgLv(title).trim() }));
+    }
+    const p2 = n => String(n).padStart(2, "0"), d0 = new Date(Date.now() - 864e5);
+    const from = "" + d0.getFullYear() + p2(d0.getMonth() + 1) + p2(d0.getDate()) + p2(d0.getHours()) + p2(d0.getMinutes()) + p2(d0.getSeconds());
+    const n = { bad: CLHM.arcs.some(a => a.lv === "lv-bad") ? 0 : null, warn: CLHM.arcs.some(a => a.lv === "lv-warn") ? 0 : null };
+    let last = null;
+    for (const a of CLHM.arcs) {
+      const x = new DOMParser().parseFromString(await hsGet("/quad/msg/" + a.id + "/200"), "text/xml");
+      for (const e of x.querySelectorAll("msg")) {
+        const date = e.getAttribute("date") || "", text = e.getAttribute("text") || "";
+        if (!last || date > last.date) last = { date, text };
+        if (date >= from && a.lv === "lv-bad") n.bad++; else if (date >= from && a.lv === "lv-warn") n.warn++;
+      }
+    }
+    CLHM.n = n; CLHM.err = false;
+    const nw = new Date(), today = "" + nw.getFullYear() + p2(nw.getMonth() + 1) + p2(nw.getDate());
+    CLHM.last = last ? (last.date.slice(0, 8) === today ? "" : last.date.slice(6, 8) + "." + last.date.slice(4, 6) + ". ") + last.date.slice(8, 10) + ":" + last.date.slice(10, 12) + "  " + last.text : "";
+  } catch (e) { if (!CLHM.err) log("··", "Kopfzeile Meldungen: " + e.message); CLHM.err = true; }
+  CLHM.at = Date.now(); CLHM.busy = false;
+}
+function clHeadPaint() {
+  const lb = $("cl-lb"), lr = $("cl-lr"), lg = $("cl-lg"), tk = $("cl-tick"); if (!lb || !tk) return;
+  const on = state === "on", lamp = (el, txt, lit, tip) => { el.textContent = txt; el.classList.toggle("lt-off", !lit); el.title = tip || ""; };
+  lamp(lb, on ? "HS · online" : "HS · getrennt", on, "Verbindung zum HomeServer");
+  lamp(lr, "Gefahr · " + (CLHM.n.bad === null ? "–" : CLHM.n.bad + " (24 h)"), CLHM.n.bad > 0, "Meldungen der Stufe Gefahr in den letzten 24 Stunden");
+  lamp(lg, "Achtung · " + (CLHM.n.warn === null ? "–" : CLHM.n.warn + " (24 h)"), CLHM.n.warn > 0, "Meldungen der Stufe Achtung in den letzten 24 Stunden");
+  tk.textContent = CLHM.last; tk.title = CLHM.last;
+}
+function clHeadLights() {
+  if (!document.documentElement.classList.contains("cl-lcars2")) return;
+  clHeadPaint();
+  if (PLUGS && state === "on") clHeadPoll().then(clHeadPaint);
+}
+setInterval(() => { if (CLASSIC) clHeadLights(); }, 30000);
 function clHead() {
   const d = new Date(), wd = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"][d.getDay()];
   const t = k => { const ko = P_ && P_.header && P_.header[k], n = ko && num(ko); return n === undefined || n === null ? "–" : fmt(n, 1) + "°C"; };
@@ -3734,6 +3861,7 @@ function clHead() {
   $("cl-time").textContent = d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
   $("cl-tout").innerHTML = `<span class="cl-ti">${qf("status_temp_out") || ""}</span>${t("temp_out")}`;
   $("cl-tin").innerHTML = `<span class="cl-ti">${qf("status_temp_in") || ""}</span>${t("temp_in")}`;
+  clHeadLights();
 }
 /* Maßstab und Aufteilung. Breit: 1366 × 768 eingepasst. Handy: 453 breit auf die Fensterbreite, die Liste bekommt so viele
    Zeilen, wie in die Höhe passen (mindestens 10). Rückgabe: true, wenn sich die Aufteilung geändert hat (neu zeichnen). */
