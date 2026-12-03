@@ -167,7 +167,6 @@ html:not(.cl-gira) .cl-vt .row{border-bottom-color:#ffffff14}html:not(.cl-gira) 
 #classic.cl-43 .cl-row,#classic.cl-43 .cl-lrow,#classic.cl-43 .cl-bar{width:500px}
 #classic.cl-43 .cl-mt{width:164px}
 #classic.cl-43 .cl-mt .t1,#classic.cl-43 .cl-mt .t2{width:104px;font-size:15px}
-#classic.cl-43 .cl-mi{left:105px;width:58px}
 #classic.cl-43 .cl-mi{left:100px;width:64px}
 #classic.cl-43 .cl-mi>svg:not([preserveAspectRatio]){width:48px;height:48px}
 #classic.cl-43 .cl-ico{left:-3px;top:-4px;width:46px;height:46px}
@@ -175,7 +174,7 @@ html:not(.cl-gira) .cl-vt .row{border-bottom-color:#ffffff14}html:not(.cl-gira) 
 #classic.cl-43 .cl-quad{left:506px;width:510px}
 #classic.cl-43 .cl-qctl,#classic.cl-43 .cl-qb{width:510px}
 #classic.cl-43 .cl-qb > .cl-vgrid{width:510px;transform:none}
-#classic.cl-43 .cl-qb > .cl-sub,#classic.cl-43 .cl-qb > .cl-chart,#classic.cl-43 .cl-qb > .cl-sonos,#classic.cl-43 .cl-qb > .cl-camv,#classic.cl-43 .cl-qb > .cl-camg{transform:scale(.75,1);transform-origin:0 0}
+#classic.cl-43 .cl-qb > .cl-sub,#classic.cl-43 .cl-qb > .cl-chart,#classic.cl-43 .cl-qb > .cl-sonos,#classic.cl-43 .cl-qb > .cl-camv,#classic.cl-43 .cl-qb > .cl-camg{transform:scale(.75);transform-origin:0 0}
 #classic.cl-43 .cl-psel{width:366px}
 #classic.cl-43 .cl-name{width:200px}
 #classic.cl-43 .cl-name.noico{width:220px}
@@ -260,7 +259,10 @@ svg.ef{display:block;width:100%;font-variant-numeric:tabular-nums}.ef text:not([
 .ef .ef-l0{fill:none;stroke:var(--ef-rim);stroke-width:1}.ef .ef-vv{font-size:7.5px;font-weight:600}.ef .ef-vn{font-size:6px;opacity:.72}.ef .ef-demo{font-size:6.5px;font-weight:700;letter-spacing:.5px}
 .ef .ef-t,.ef .ef-tp{cursor:pointer}.ef .ef-tb{font-size:8px;font-weight:700;fill:#fff}.ef .ef-tn{font-size:8.5px}.ef .ef-tv{font-weight:600}
 .ef .ef-kv{font-size:10px;font-weight:700}.ef .ef-pop{animation:efpop .3s ease-out;transform-box:fill-box;transform-origin:center}@keyframes efpop{from{transform:translate(var(--dx),var(--dy)) scale(.35);opacity:.2}}
-@media (prefers-reduced-motion:reduce){.ef .ef-live{animation:none}}   /* v0.9.60: die Linien laufen immer – die Richtung ist die Aussage */
+@media (prefers-reduced-motion:reduce){.ef .ef-live{animation:none}}
+@media (prefers-reduced-motion:reduce){
+  html.cl-lcars *,html.cl-lcars *::before,html.cl-lcars *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+}   /* v0.9.60: die Linien laufen immer – die Richtung ist die Aussage */
 .pval{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg)}
 .pval .cap{font-size:13px;color:var(--muted);margin-bottom:4px}
 .pval .row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
@@ -482,59 +484,65 @@ input[type=range]{flex:1;accent-color:var(--acc);min-width:0}
 input[type=color]{width:34px;height:30px;border:0;background:none;padding:0;flex:none}
 #log{font:11px ui-monospace,Consolas,monospace;white-space:pre;max-height:300px;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:16px}
 /* LCARS-inspiriertes Theme: eigene Farben und Formen, ohne Star-Trek-Logos oder Originalgrafiken. */
-html.cl-lcars{--bg:#090b13;--panel:#151525;--ink:#f4e7cf;--muted:#b6a8c7;--line:#3c3854;--acc:#ff9d3d;--acc-soft:#2b2340;--on:#f6c85f;--ok:#6cc9d8;--err:#ef665f}
-html.cl-lcars body{background:#090b13;color:#f4e7cf;font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif}
-html.cl-lcars #app{background:#090b13;color:#f4e7cf}
-html.cl-lcars #app main{background:linear-gradient(135deg,#090b13,#111329 55%,#090b13)}
-html.cl-lcars #app .top{border-bottom:4px solid #9b78c8;background:#151525;box-shadow:0 5px 0 #ff9d3d}
-html.cl-lcars #app .brand b,html.cl-lcars #app h2,html.cl-lcars #app .name{color:#f6c85f}
-html.cl-lcars #app .card,html.cl-lcars #app .pval{background:#151525;border-color:#3c3854;border-radius:18px;box-shadow:inset 0 0 0 2px #20203a,0 4px 0 #080910}
-html.cl-lcars #app .chip,html.cl-lcars #app button{border-color:#9b78c8;color:#f4e7cf}
-html.cl-lcars #app .chip:hover,html.cl-lcars #app button:hover{background:#9b78c8;color:#090b13}
-html.cl-lcars #app nav{background:#111329;border-right:6px solid #ff9d3d}
-html.cl-lcars #app nav .fl{color:#ff9d3d;border-bottom-color:#9b78c8}
-html.cl-lcars #app nav button.act{background:#ff9d3d;color:#090b13;border-radius:0 18px 18px 0}
-html.cl-lcars #app input,html.cl-lcars #app select,html.cl-lcars #app textarea{background:#20203a;color:#f4e7cf;border-color:#9b78c8}
-html.cl-lcars #classic{background:#05060b;color:#f4e7cf;font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif}
-html.cl-lcars #clstage{background:#090b13;color:#f4e7cf}
-html.cl-lcars .cl-head{background:linear-gradient(90deg,#151525 0 58%,#20203a);border-bottom:5px solid #9b78c8}
-html.cl-lcars .cl-head::after{background:#ff9d3d;height:3px;left:18px;right:18px;top:46px}
-html.cl-lcars #cl-title{color:#f6c85f;font-weight:bold;letter-spacing:.8px}
-html.cl-lcars #cl-left{background:#0d0e1b;border-right:6px solid #ff9d3d}
-html.cl-lcars .cl-row,html.cl-lcars .cl-lrow{background:linear-gradient(90deg,#151525,#20203a);border-bottom:2px solid #090a12;color:#f4e7cf!important}
-html.cl-lcars .cl-row.act{background:#30304e;box-shadow:inset 6px 0 0 #ff9d3d}
-html.cl-lcars .cl-name,html.cl-lcars .cl-lrow{color:#f4e7cf!important;font-weight:bold}
-html.cl-lcars .cl-ico,html.cl-lcars .cl-mi{color:#f6c85f}
-html.cl-lcars .cl-mt{background:#20203a;border:2px solid #9b78c8;border-radius:0 18px 18px 0;color:#f4e7cf}
-html.cl-lcars .cl-mt:nth-child(3n+1){border-color:#ff9d3d}
-html.cl-lcars .cl-mt .t1,html.cl-lcars .cl-mt .t2{color:#f4e7cf}
+html.cl-lcars{--bg:#090b13;--panel:#151525;--ink:#f4e7cf;--muted:#b6a8c7;--line:#3c3854;--acc:#ff9d3d;--acc-soft:#2b2340;--on:#f6c85f;--ok:#6cc9d8;--err:#ef665f;--lc-bg:#090b13;--lc-panel:#151525;--lc-panel-2:#20203a;--lc-orange:#ff9d3d;--lc-violet:#9b78c8;--lc-gold:#f6c85f;--lc-text:#f4e7cf;--lc-muted:#b6a8c7;--lc-line:#3c3854;--lc-gap:6px;--lc-radius:18px;--lc-focus:#ffcc66}
+html.cl-lcars body{background:var(--lc-bg);color:var(--lc-text);font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif}
+html.cl-lcars #app{background:var(--lc-bg);color:var(--lc-text)}
+html.cl-lcars #app main{background:linear-gradient(135deg,var(--lc-bg),#111329 55%,var(--lc-bg))}
+html.cl-lcars #app .top{border-bottom:4px solid var(--lc-violet);background:var(--lc-panel);box-shadow:0 5px 0 var(--lc-orange)}
+html.cl-lcars #app .brand b,html.cl-lcars #app h2,html.cl-lcars #app .name{color:var(--lc-gold)}
+html.cl-lcars #app .card,html.cl-lcars #app .pval{background:var(--lc-panel);border-color:var(--lc-line);border-radius:18px;box-shadow:inset 0 0 0 2px var(--lc-panel-2),0 4px 0 #080910}
+html.cl-lcars #app .chip,html.cl-lcars #app button{border-color:var(--lc-violet);color:var(--lc-text)}
+html.cl-lcars #app .chip:hover,html.cl-lcars #app button:hover{background:var(--lc-violet);color:var(--lc-bg)}
+html.cl-lcars #app nav{background:#111329;border-right:6px solid var(--lc-orange)}
+html.cl-lcars #app nav .fl{color:var(--lc-orange);border-bottom-color:var(--lc-violet)}
+html.cl-lcars #app nav button.act{background:var(--lc-orange);color:var(--lc-bg);border-radius:0 18px 18px 0}
+html.cl-lcars #app input,html.cl-lcars #app select,html.cl-lcars #app textarea{background:var(--lc-panel-2);color:var(--lc-text);border-color:var(--lc-violet)}
+/* LCARS Lite: klare Tastatur-/Touch-Rückmeldung und fingerfreundliche Bedienflächen. */
+html.cl-lcars #classic button:focus-visible,html.cl-lcars #classic [role="button"]:focus-visible,html.cl-lcars #classic .cl-z:focus-visible{outline:3px solid var(--lc-focus);outline-offset:3px;z-index:10}
+html.cl-lcars #classic .cl-qa,html.cl-lcars #classic .cl-sa{min-width:44px;min-height:44px}
+html.cl-lcars #classic .cl-uhr{min-width:44px;min-height:44px;padding:7px!important}
+html.cl-lcars #classic .cl-bar button,html.cl-lcars #classic #cl-nav button{min-height:44px}
+html.cl-lcars #classic .cl-z{min-height:40px}
+html.cl-lcars #classic{background:#05060b;color:var(--lc-text);font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif}
+html.cl-lcars #clstage{background:var(--lc-bg);color:var(--lc-text)}
+html.cl-lcars .cl-head{background:linear-gradient(90deg,var(--lc-panel) 0 58%,var(--lc-panel-2));border-bottom:5px solid var(--lc-violet)}
+html.cl-lcars .cl-head::after{background:var(--lc-orange);height:3px;left:18px;right:18px;top:46px}
+html.cl-lcars #cl-title{color:var(--lc-gold);font-weight:bold;letter-spacing:.8px}
+html.cl-lcars #cl-left{background:#0d0e1b;border-right:6px solid var(--lc-orange)}
+html.cl-lcars .cl-row,html.cl-lcars .cl-lrow{background:linear-gradient(90deg,var(--lc-panel),var(--lc-panel-2));border-bottom:2px solid #090a12;color:var(--lc-text)!important}
+html.cl-lcars .cl-row.act{background:#30304e;box-shadow:inset 6px 0 0 var(--lc-orange)}
+html.cl-lcars .cl-name,html.cl-lcars .cl-lrow{color:var(--lc-text)!important;font-weight:bold}
+html.cl-lcars .cl-ico,html.cl-lcars .cl-mi{color:var(--lc-gold)}
+html.cl-lcars .cl-mt{background:var(--lc-panel-2);border:2px solid var(--lc-violet);border-radius:0 18px 18px 0;color:var(--lc-text)}
+html.cl-lcars .cl-mt:nth-child(3n+1){border-color:var(--lc-orange)}
+html.cl-lcars .cl-mt .t1,html.cl-lcars .cl-mt .t2{color:var(--lc-text)}
 html.cl-lcars .cl-led.on{background:#ef665f;box-shadow:0 0 10px #ef665f}
-html.cl-lcars .cl-cnt{background:#f6c85f;color:#090b13}
-html.cl-lcars .cl-quad{background:#101124;border:2px solid #9b78c8;border-radius:0 22px 22px 0}
-html.cl-lcars .cl-qctl{background:#20203a;border-bottom:4px solid #ff9d3d}
-html.cl-lcars .cl-tab,html.cl-lcars .cl-qa{color:#f4e7cf!important;border-left-color:#090a12!important}
-html.cl-lcars .cl-tab.act{background:#ff9d3d!important;color:#090b13!important;border-radius:0 14px 0 0}
-html.cl-lcars .cl-qb{background:#151525;color:#f4e7cf}
-html.cl-lcars .cl-vt{background:linear-gradient(135deg,#20203a,#151525);border:2px solid #3c3854;border-radius:0 16px 16px 0;box-shadow:none}
-html.cl-lcars .cl-vt .cap{color:#f6c85f;font-weight:bold}
+html.cl-lcars .cl-cnt{background:var(--lc-gold);color:var(--lc-bg)}
+html.cl-lcars .cl-quad{background:#101124;border:2px solid var(--lc-violet);border-radius:0 22px 22px 0}
+html.cl-lcars .cl-qctl{background:var(--lc-panel-2);border-bottom:4px solid var(--lc-orange)}
+html.cl-lcars .cl-tab,html.cl-lcars .cl-qa{color:var(--lc-text)!important;border-left-color:#090a12!important}
+html.cl-lcars .cl-tab.act{background:var(--lc-orange)!important;color:var(--lc-bg)!important;border-radius:0 14px 0 0}
+html.cl-lcars .cl-qb{background:var(--lc-panel);color:var(--lc-text)}
+html.cl-lcars .cl-vt{background:linear-gradient(135deg,var(--lc-panel-2),var(--lc-panel));border:2px solid var(--lc-line);border-radius:0 16px 16px 0;box-shadow:none}
+html.cl-lcars .cl-vt .cap{color:var(--lc-gold);font-weight:bold}
 html.cl-lcars .cl-vt .row{border-bottom-color:#6b5a80}html.cl-lcars .cl-vt .row b{color:#6cc9d8}
-html.cl-lcars .cl-pi .cl-t{color:#f4e7cf}
-html.cl-lcars .cl-bar,html.cl-lcars #cl-nav{background:#101124;border-top:4px solid #9b78c8}
-html.cl-lcars .cl-bar button,html.cl-lcars #cl-nav button{color:#f4e7cf!important;border-left-color:#3c3854!important}
-html.cl-lcars #cl-nav button.act,html.cl-lcars .cl-bar button:not(:disabled):hover{background:#ff9d3d;color:#090b13!important}
-html.cl-lcars #cl-sys{background:#20203a;border:2px solid #ff9d3d;border-radius:16px;overflow:hidden}
-html.cl-lcars #cl-sys button{color:#f4e7cf;border-bottom-color:#3c3854}
-html.cl-lcars #cl-sys button:hover{background:#ff9d3d;color:#090b13}
-html.cl-lcars .cl-pgb{background:#101124;border-top:2px solid #9b78c8}
-html.cl-lcars .cl-pgb button{color:#f4e7cf!important;border-left-color:#3c3854!important}
-html.cl-lcars .cl-pgb button:hover{background:#ff9d3d;color:#090b13!important}
-html.cl-lcars .cl-sub{background:#20203a;border-bottom:3px solid #ff9d3d}
-html.cl-lcars .cl-sa,html.cl-lcars .cl-st{color:#f4e7cf}
-html.cl-lcars .cl-psel{background:#20203a;color:#f6c85f;border-bottom:3px solid #ff9d3d}
-html.cl-lcars .cl-uhr{color:#ff9d3d!important}html.cl-lcars .cl-uhr.on{color:#f6c85f!important}
-html.cl-lcars .cl-qmsg,html.cl-lcars #cl-log{background:#151525;color:#f4e7cf}
+html.cl-lcars .cl-pi .cl-t{color:var(--lc-text)}
+html.cl-lcars .cl-bar,html.cl-lcars #cl-nav{background:#101124;border-top:4px solid var(--lc-violet)}
+html.cl-lcars .cl-bar button,html.cl-lcars #cl-nav button{color:var(--lc-text)!important;border-left-color:var(--lc-line)!important}
+html.cl-lcars #cl-nav button.act,html.cl-lcars .cl-bar button:not(:disabled):hover{background:var(--lc-orange);color:var(--lc-bg)!important}
+html.cl-lcars #cl-sys{background:var(--lc-panel-2);border:2px solid var(--lc-orange);border-radius:16px;overflow:hidden}
+html.cl-lcars #cl-sys button{color:var(--lc-text);border-bottom-color:var(--lc-line)}
+html.cl-lcars #cl-sys button:hover{background:var(--lc-orange);color:var(--lc-bg)}
+html.cl-lcars .cl-pgb{background:#101124;border-top:2px solid var(--lc-violet)}
+html.cl-lcars .cl-pgb button{color:var(--lc-text)!important;border-left-color:var(--lc-line)!important}
+html.cl-lcars .cl-pgb button:hover{background:var(--lc-orange);color:var(--lc-bg)!important}
+html.cl-lcars .cl-sub{background:var(--lc-panel-2);border-bottom:3px solid var(--lc-orange)}
+html.cl-lcars .cl-sa,html.cl-lcars .cl-st{color:var(--lc-text)}
+html.cl-lcars .cl-psel{background:var(--lc-panel-2);color:var(--lc-gold);border-bottom:3px solid var(--lc-orange)}
+html.cl-lcars .cl-uhr{color:var(--lc-orange)!important}html.cl-lcars .cl-uhr.on{color:var(--lc-gold)!important}
+html.cl-lcars .cl-qmsg,html.cl-lcars #cl-log{background:var(--lc-panel);color:var(--lc-text)}
 /* LCARS (1): Wertanzeigen-Kacheln – der 2-px-Rahmen verkleinerte die Kachel von innen, dadurch wurde die unterste Zeile abgeschnitten. Rahmen als Innenschatten, Zeilen kompakter. */
-html.cl-lcars #classic .cl-vt{border:0;box-shadow:inset 0 0 0 2px #3c3854}
+html.cl-lcars #classic .cl-vt{border:0;box-shadow:inset 0 0 0 2px var(--lc-line)}
 html.cl-lcars #classic .cl-vt .list{bottom:3px}
 html.cl-lcars #classic .cl-vt .row{font-size:min(11.5px,calc(var(--rh) * .16));line-height:1.1;padding:0}
 html.cl-lcars #classic .cl-vt .cap{letter-spacing:.02em}
